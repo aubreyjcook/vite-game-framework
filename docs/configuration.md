@@ -104,11 +104,11 @@ Built-ins that exist without an env file: `import.meta.env.MODE`, `BASE_URL`, `D
 Create the module under `src/` and import it from `src/main.ts` or from another module in `src/`. The alias and a relative path from inside `src/` resolve to the same file:
 
 ```ts
-import { greet } from '@/greet'
+import { el } from '@/el'
 ```
 
 ```ts
-import { greet } from './greet'
+import { el } from './el'
 ```
 
 The relative import does not need a `paths` entry.

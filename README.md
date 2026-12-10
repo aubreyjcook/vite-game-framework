@@ -2,7 +2,7 @@
 
 Starter for a TypeScript program that runs in the browser. The page is TypeScript and the DOM. [Vite](https://vite.dev/) serves it during development and writes the production bundle. The TypeScript compiler typechecks the program and leaves emit to Vite (`noEmit`).
 
-Node.js 22.12 or newer and pnpm 11. The package manager is pinned in `package.json` (`packageManager`).
+Node.js 22.12 or newer and pnpm 10 or newer. No pnpm version is pinned, so the installed pnpm is used as-is.
 
 ## Layout
 

@@ -5,14 +5,7 @@ Two ways to start a TypeScript + Vite program: copy this repository, or scaffold
 ## Prerequisites
 
 - **Node.js 22.12 or newer.** `package.json` sets `"engines": { "node": ">=22.12" }`. Vite itself runs on Node 20.19+ or 22.12+. This template stays on the 22 line.
-- **pnpm 11.22.0.** That version is the `packageManager` field. Corepack will use it when you run `pnpm` in this directory:
-
-  ```powershell
-  corepack enable
-  corepack prepare pnpm@11.22.0 --activate
-  ```
-
-Check with `node -v` and `pnpm -v`.
+- **pnpm 10 or newer.** Any recent pnpm works; no version is pinned. Check with `node -v` and `pnpm -v`.
 
 ## Copy this repository
 
@@ -58,4 +51,4 @@ After copying this repository:
 
 1. Set `name` in `package.json` to the program's package name. `private` stays `true` unless you publish it.
 2. Set `VITE_APP_TITLE` in `.env.example`. That file is the tracked source of public env vars. Copy it to `.env` (gitignored) so Vite loads the value. The `<title>` in `index.html` is `%VITE_APP_TITLE%`, so the tab title follows the variable.
-3. Replace `src/greet.ts` and the `greet(...)` call in `src/main.ts`. Those files exist so a fresh install renders a heading and proves the `@/` import.
+3. Replace the game modules under `src/` (`src/game.ts`, the interface in `src/main.ts`, and the styles). A fresh install plays Snake and proves the `@/` import.
