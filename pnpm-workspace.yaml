@@ -1,0 +1,5 @@
+# TypeScript 7 and Vite 8 (rolldown/lightningcss) resolve their native
+# platform binaries via import.meta.resolve, which does not follow pnpm's
+# isolated symlink/junction layout on Windows. A flat (hoisted) node_modules
+# puts those packages at the top level where resolution succeeds.
+nodeLinker: hoisted

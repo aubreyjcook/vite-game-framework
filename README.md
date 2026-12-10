@@ -8,8 +8,9 @@ Node.js 22.12 or newer and pnpm 11. The package manager is pinned in `package.js
 
 ```
 index.html                 Browser entry. Loads /src/main.ts.
-src/main.ts                Program entry. Mounts the page into #app.
-src/greet.ts               Sample module, imported as @/greet.
+src/main.ts                Program entry. Builds the game interface into #app.
+src/game.ts                Game rules: state, movement, food, scoring.
+src/el.ts                  Small element helper for building the DOM.
 src/style.css              Page styles, imported from main.ts.
 src/vite-env.d.ts          Types for import.meta.env.
 vite.config.ts             Vite: @ alias and the dev-server port.
@@ -17,6 +18,7 @@ tsconfig.json              Project references for the two configs below.
 tsconfig.app.json          Typecheck src/ (browser, DOM).
 tsconfig.node.json         Typecheck vite.config.ts (Node).
 .env.example               Tracked list of VITE_ variables.
+pnpm-workspace.yaml        pnpm settings (hoisted node_modules).
 package.json               Scripts and devDependencies.
 ```
 
@@ -30,7 +32,7 @@ pnpm install
 pnpm dev
 ```
 
-Open http://localhost:5173. The page heading is `Hello, TS Vite`: `greet` in `src/greet.ts` plus `VITE_APP_TITLE` from `.env`.
+Open http://localhost:5173. It plays Snake: steer with the arrow keys or WASD, pause with Space, and start with Enter. The high score persists in `localStorage`.
 
 ```powershell
 pnpm typecheck   # tsc only
@@ -44,7 +46,7 @@ Copy the directory. Give the copy its own git history with `git init` after remo
 
 1. Change `name` in `package.json`.
 2. Set `VITE_APP_TITLE` in `.env.example`, and copy that file to `.env`.
-3. Replace `src/greet.ts` and the call in `src/main.ts` with the program. [Layouts and UIs](docs/ui.md) covers building the page from the DOM and CSS.
+3. Replace the game modules under `src/` with the program. [Layouts and UIs](docs/ui.md) covers building the page from the DOM and CSS.
 
 ## Documentation
 
